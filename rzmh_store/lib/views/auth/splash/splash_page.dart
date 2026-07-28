@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-
-import '../../../../controllers/cubits/auth/auth_cubit.dart';
-import '../../../../controllers/cubits/auth/auth_state.dart';
-import '../../../../di/injection.dart';
+import 'package:rzmh_store/controllers/cubits/auth/auth_cubit.dart';
+import 'package:rzmh_store/controllers/cubits/auth/auth_state.dart';
+import 'package:rzmh_store/di/injection.dart';
 
 class SplashPage extends StatelessWidget {
   const SplashPage({super.key});

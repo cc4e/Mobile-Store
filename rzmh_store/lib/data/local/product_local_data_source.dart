@@ -175,18 +175,6 @@ class ProductLocalDataSource {
         offset: offset,
       );
 
-      print('Search: $searchQuery');
-      print('Category: $category');
-      print('Rows: ${result.length}');
-
-      for (final row in result.take(5)) {
-        print(
-          '${row['product_name']} | '
-          '${row['sub_category']} | '
-          '${row['article_type']}',
-        );
-      }
-
       return result.map((json) => ProductModel.fromJson(json)).toList();
     } on DatabaseException {
       throw CacheException();

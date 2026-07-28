@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-
-import '../../../../../controllers/cubits/auth/auth_cubit.dart';
-import '../../../../../controllers/cubits/auth/auth_state.dart';
+import 'package:rzmh_store/controllers/cubits/auth/auth_cubit.dart';
+import 'package:rzmh_store/controllers/cubits/auth/auth_state.dart';
 
 class RegisterButton extends StatelessWidget {
   final GlobalKey<FormState> formKey;

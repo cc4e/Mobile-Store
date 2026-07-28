@@ -1,3 +1,5 @@
+// ignore_for_file: depend_on_referenced_packages
+
 import 'package:postgrest/postgrest.dart';
 
 import '../../core/errors/exceptions.dart';
@@ -26,12 +28,7 @@ class ProductRemoteDataSource {
       return response
           .map<ProductModel>((json) => ProductModel.fromJson(json))
           .toList();
-    } catch (e, stackTrace) {
-      print('========================================');
-      print('ProductRemoteDataSource.getProducts()');
-      print('Error: $e');
-      print(stackTrace);
-      print('========================================');
+    } catch (e) {
       rethrow;
     }
   }
@@ -49,12 +46,7 @@ class ProductRemoteDataSource {
       }
 
       return ProductModel.fromJson(response);
-    } catch (e, stackTrace) {
-      print('========================================');
-      print('ProductRemoteDataSource.getProductById()');
-      print('Error: $e');
-      print(stackTrace);
-      print('========================================');
+    } catch (e) {
       rethrow;
     }
   }

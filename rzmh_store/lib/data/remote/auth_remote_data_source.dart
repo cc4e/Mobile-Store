@@ -1,3 +1,5 @@
+// ignore_for_file: unused_catch_clause, unnecessary_non_null_assertion, dead_code, unnecessary_null_comparison
+
 import 'package:rzmh_store/core/errors/exceptions.dart';
 import 'package:rzmh_store/core/services/supabase_service.dart';
 import 'package:rzmh_store/models/auth/user_model.dart';
@@ -46,9 +48,6 @@ class AuthRemoteDataSource {
     required String fullName,
   }) async {
     try {
-      print('Email: $email');
-      print('Password: $password');
-      print('Full Name: $fullName');
       final response = await _client.auth.signUp(
         email: email,
         password: password,
@@ -69,17 +68,7 @@ class AuthRemoteDataSource {
             ? DateTime.parse(user.createdAt!)
             : null,
       );
-    } on AuthException catch (e, stackTrace) {
-      print('================ AUTH ERROR ================');
-      print('Message: ${e.message}');
-      print('Status Code: ${e.statusCode}');
-      print('Code: ${e.code}');
-      print(stackTrace);
-      rethrow;
-    } catch (e, stackTrace) {
-      print('============== UNKNOWN ERROR ==============');
-      print(e);
-      print(stackTrace);
+    } catch (e) {
       rethrow;
     }
   }

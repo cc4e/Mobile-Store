@@ -37,7 +37,7 @@ class ProductDetailsPage extends StatelessWidget {
                   fileName: product.imageName,
                 ),
                 fit: BoxFit.cover,
-                errorBuilder: (_, __, ___) {
+                errorBuilder: (_, _, _) {
                   return const Center(
                     child: Icon(Icons.image_not_supported_outlined, size: 80),
                   );
